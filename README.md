@@ -42,12 +42,20 @@
 
 - [Cite This Work](#cite-this-work)
 - [Fee Speed Definitions](#fee-speed-definitions)
+- [Gas Price Reporting Index](#gas-price-reporting-index)
+  * [Cite This Work](#cite-this-work)
+  * [Fee Speed Definitions](#fee-speed-definitions)
     + [api.txprice.com](#apitxpricecom)
-    + [bnc-ext](#bnc-ext)
-      - [gas.blocknative.com](#Blocknative-Gas-Estimator)
+    + [Blocknative](#blocknative)
+      - [gas.blocknative.com](#gasblocknativecom)
+      - [bnc-ext](#bnc-ext)
+      - [BlockNative Chrome Extenstion](#blocknative-chrome-extenstion)
+      - [sample response](#sample-response)
     + [WalletConnect](#walletconnect)
-    + [Flashbots](#flashbots)
       - [specification](#specification)
+      - [sample response](#sample-response-1)
+    + [Flashbots](#flashbots)
+      - [specification](#specification-1)
       - [request sample](#request-sample)
       - [response](#response)
     + [EtherScan](#etherscan)
@@ -68,78 +76,23 @@
 - [URL Index](#url-index)
 
 
-
-
 ## Cite This Work
 
 > [see CITATION.cff](https://github.com/sambacha/gas-reporting/blob/master/CITATION.cff)
 
 ```latex
-Bacha, S. (2021). Gas Reporting Index (Version 1.1.4) [Computer software]. https://doi.org/10.5281/zenodo.1234
-```
-### gas.blocknative.com
-
-> Note: This is powered by Blocknative's global mempool data platform
- 
-```jsonc
-{
-  "system": "ethereum",
-  "network": "main",
-  "unit": "gwei",
-  "maxPrice": 336,
-  "currentBlockNumber": 13095949,
-  "msSinceLastBlock": 4542,
-  "blockPrices": [
-    {
-      "blockNumber": 13095950,
-      "baseFeePerGas": 113.110076547,
-      "estimatedTransactionCount": 172,
-      "estimatedPrices": [
-        {
-          "confidence": 99,
-          "price": 129,
-          "maxPriorityFeePerGas": 15.96,
-          "maxFeePerGas": 242.18
-        },
-        {
-          "confidence": 95,
-          "price": 119,
-          "maxPriorityFeePerGas": 6.84,
-          "maxFeePerGas": 233.06
-        },
-        {
-          "confidence": 90,
-          "price": 118,
-          "maxPriorityFeePerGas": 5.09,
-          "maxFeePerGas": 231.31
-        },
-        {
-          "confidence": 80,
-          "price": 116,
-          "maxPriorityFeePerGas": 3.21,
-          "maxFeePerGas": 229.43
-        },
-        {
-          "confidence": 70,
-          "price": 115,
-          "maxPriorityFeePerGas": 2.28,
-          "maxFeePerGas": 228.5
-        }
-      ]
-    }
-  ]
-}
+Bacha, S. (2021). Gas Reporting Index (Version 1.1.5) [Computer software]. https://doi.org/10.5281/zenodo.1234
 ```
 
 ```bibtex
 @software{Bacha_Gas_Reporting_Index_2021,
 author = {Bacha, Sam},
-doi = {10.5281/zenodo.1234},
-license = {Apache-2.0},
-month = {2},
+ipfs = {$CID},
+license = {CC-2.5-NC/MIT},
+month = {10},
 title = {{Gas Reporting Index}},
 url = {https://github.com/sambacha/gas-reporting},
-version = {1.1.4},
+version = {1.1.5},
 year = {2021}
 }
 ```
@@ -206,7 +159,65 @@ year = {2021}
 }
 ```
 
-### bnc-ext
+### Blocknative
+
+> @note there are two seperate entries 
+
+#### gas.blocknative.com
+
+> Note: This is powered by Blocknative's global mempool data platform
+ 
+```jsonc
+{
+  "system": "ethereum",
+  "network": "main",
+  "unit": "gwei",
+  "maxPrice": 336,
+  "currentBlockNumber": 13095949,
+  "msSinceLastBlock": 4542,
+  "blockPrices": [
+    {
+      "blockNumber": 13095950,
+      "baseFeePerGas": 113.110076547,
+      "estimatedTransactionCount": 172,
+      "estimatedPrices": [
+        {
+          "confidence": 99,
+          "price": 129,
+          "maxPriorityFeePerGas": 15.96,
+          "maxFeePerGas": 242.18
+        },
+        {
+          "confidence": 95,
+          "price": 119,
+          "maxPriorityFeePerGas": 6.84,
+          "maxFeePerGas": 233.06
+        },
+        {
+          "confidence": 90,
+          "price": 118,
+          "maxPriorityFeePerGas": 5.09,
+          "maxFeePerGas": 231.31
+        },
+        {
+          "confidence": 80,
+          "price": 116,
+          "maxPriorityFeePerGas": 3.21,
+          "maxFeePerGas": 229.43
+        },
+        {
+          "confidence": 70,
+          "price": 115,
+          "maxPriorityFeePerGas": 2.28,
+          "maxFeePerGas": 228.5
+        }
+      ]
+    }
+  ]
+}
+```
+
+#### bnc-ext
 
 #### BlockNative Chrome Extenstion
 
